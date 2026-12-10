@@ -43,3 +43,7 @@ windows的游戏合集
 * 游戏下载器
 * PC+安卓+iOS游戏超大合集【21.9T】 [夸克网盘下载](https://pan.quark.cn/s/59edfd6ca072)
 * [小霸王在线游戏](https://www.yikm.net/)
+
+#### 在线游戏网站
+* [SunnyGame](https://ranxin.icu/) 
+* [80后经典游戏网](https://wgame80.com/) 
